@@ -12,14 +12,12 @@ El dashboard conserva los datos y procedimientos del EDA original: elimina las c
 
 ## Dashboard publicado
 
-**URL pública:** pendiente de publicación en Streamlit Community Cloud. Sustituir esta línea por el enlace real después de verificar el despliegue.
+[**URL pública**](https://tarea4programacion-mc7wrvtdigs6bcrnvpskbt.streamlit.app)
 
 ## Captura de pantalla
 
-<!-- Después de ejecutar la aplicación, guardar una captura real como captura_dashboard.png junto a README.md y descomentar la línea siguiente. -->
-<!-- ![Dashboard SIATA funcionando](captura_dashboard.png) -->
+<img width="2770" height="1476" alt="image" src="https://github.com/user-attachments/assets/b4b6aaff-211d-43db-9e4e-ff35a8f07cb8" />
 
-*Pendiente: incorporar una captura real del dashboard ejecutándose en el navegador.*
 
 ## Hallazgos principales del EDA
 
